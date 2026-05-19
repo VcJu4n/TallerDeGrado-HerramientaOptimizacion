@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema AYNI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <h1>Sistema AYNI</h1>
+    <p>Herramienta inteligente para la distribucion equitativa de tareas comunitarias.</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>Panel principal</h2>
+        <p>Este prototipo permite ejecutar un experimento de optimizacion basado en comunarios, tareas comunales e historial de ayni.</p>
+
+        <div class="stats">
+            <div>
+                <strong>{{ total_comunarios }}</strong>
+                <span>Comunarios</span>
+            </div>
+            <div>
+                <strong>{{ total_tareas }}</strong>
+                <span>Tareas</span>
+            </div>
+            <div>
+                <strong>{{ total_historial }}</strong>
+                <span>Registros de historial</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <a href="/comunarios" class="btn">Ver comunarios</a>
+            <a href="/optimizar" class="btn primary">Ejecutar optimizacion</a>
+        </div>
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

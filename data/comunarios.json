@@ -1,0 +1,92 @@
+[
+  {
+    "id": "COM-001",
+    "nombre": "Juan Perez",
+    "sexo": "M",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 12,
+    "habilidades": ["siembra", "cosecha"]
+  },
+  {
+    "id": "COM-002",
+    "nombre": "Maria Quispe",
+    "sexo": "F",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 10,
+    "habilidades": ["organizacion", "cosecha"]
+  },
+  {
+    "id": "COM-003",
+    "nombre": "Pedro Mamani",
+    "sexo": "M",
+    "condicion_vulnerabilidad": "adulto_mayor",
+    "capacidad_laboral_plena": false,
+    "horas_disponibles_semana": 6,
+    "habilidades": ["organizacion"]
+  },
+  {
+    "id": "COM-004",
+    "nombre": "Ana Choque",
+    "sexo": "F",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 14,
+    "habilidades": ["mantenimiento_hidrico", "construccion"]
+  },
+  {
+    "id": "COM-005",
+    "nombre": "Luis Flores",
+    "sexo": "M",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 8,
+    "habilidades": ["construccion", "mantenimiento_hidrico"]
+  },
+  {
+    "id": "COM-006",
+    "nombre": "Rosa Condori",
+    "sexo": "F",
+    "condicion_vulnerabilidad": "dependientes_a_cargo",
+    "capacidad_laboral_plena": false,
+    "horas_disponibles_semana": 5,
+    "habilidades": ["cosecha"]
+  },
+  {
+    "id": "COM-007",
+    "nombre": "Carlos Vargas",
+    "sexo": "M",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 15,
+    "habilidades": ["siembra", "mantenimiento_hidrico"]
+  },
+  {
+    "id": "COM-008",
+    "nombre": "Elena Rojas",
+    "sexo": "F",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 9,
+    "habilidades": ["organizacion", "siembra"]
+  },
+  {
+    "id": "COM-009",
+    "nombre": "Miguel Soria",
+    "sexo": "M",
+    "condicion_vulnerabilidad": "enfermedad_cronica",
+    "capacidad_laboral_plena": false,
+    "horas_disponibles_semana": 4,
+    "habilidades": ["organizacion"]
+  },
+  {
+    "id": "COM-010",
+    "nombre": "Lucia Arce",
+    "sexo": "F",
+    "condicion_vulnerabilidad": "ninguna",
+    "capacidad_laboral_plena": true,
+    "horas_disponibles_semana": 11,
+    "habilidades": ["cosecha", "siembra"]
+  }
+]

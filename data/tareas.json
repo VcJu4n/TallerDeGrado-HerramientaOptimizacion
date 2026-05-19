@@ -1,0 +1,66 @@
+[
+  {
+    "id": "TAR-001",
+    "descripcion": "Limpieza del canal de riego principal",
+    "tipo_labor": "mantenimiento_hidrico",
+    "urgencia": "alta",
+    "esfuerzo_estimado_horas": 4,
+    "fecha": "2026-06-10"
+  },
+  {
+    "id": "TAR-002",
+    "descripcion": "Apoyo en siembra comunitaria",
+    "tipo_labor": "siembra",
+    "urgencia": "media",
+    "esfuerzo_estimado_horas": 5,
+    "fecha": "2026-06-11"
+  },
+  {
+    "id": "TAR-003",
+    "descripcion": "Cosecha colectiva de papa",
+    "tipo_labor": "cosecha",
+    "urgencia": "media",
+    "esfuerzo_estimado_horas": 4,
+    "fecha": "2026-06-12"
+  },
+  {
+    "id": "TAR-004",
+    "descripcion": "Reparacion de muro comunal",
+    "tipo_labor": "construccion",
+    "urgencia": "alta",
+    "esfuerzo_estimado_horas": 6,
+    "fecha": "2026-06-13"
+  },
+  {
+    "id": "TAR-005",
+    "descripcion": "Organizacion de reunion comunal",
+    "tipo_labor": "organizacion",
+    "urgencia": "baja",
+    "esfuerzo_estimado_horas": 2,
+    "fecha": "2026-06-14"
+  },
+  {
+    "id": "TAR-006",
+    "descripcion": "Mantenimiento de acequia secundaria",
+    "tipo_labor": "mantenimiento_hidrico",
+    "urgencia": "media",
+    "esfuerzo_estimado_horas": 3,
+    "fecha": "2026-06-15"
+  },
+  {
+    "id": "TAR-007",
+    "descripcion": "Preparacion de terreno agricola",
+    "tipo_labor": "siembra",
+    "urgencia": "alta",
+    "esfuerzo_estimado_horas": 5,
+    "fecha": "2026-06-16"
+  },
+  {
+    "id": "TAR-008",
+    "descripcion": "Clasificacion de productos cosechados",
+    "tipo_labor": "cosecha",
+    "urgencia": "baja",
+    "esfuerzo_estimado_horas": 3,
+    "fecha": "2026-06-17"
+  }
+]

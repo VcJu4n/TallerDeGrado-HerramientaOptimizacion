@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comunarios - Sistema AYNI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <h1>Comunarios registrados</h1>
+    <p>Datos utilizados como entrada para el experimento.</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <a href="/" class="link">Volver al inicio</a>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Condicion</th>
+                    <th>Capacidad plena</th>
+                    <th>Horas disponibles</th>
+                    <th>Habilidades</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for comunario in comunarios %}
+                <tr>
+                    <td>{{ comunario.id }}</td>
+                    <td>{{ comunario.nombre }}</td>
+                    <td>{{ comunario.condicion_vulnerabilidad }}</td>
+                    <td>{{ "Si" if comunario.capacidad_laboral_plena else "No" }}</td>
+                    <td>{{ comunario.horas_disponibles_semana }}</td>
+                    <td>{{ comunario.habilidades | join(", ") }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "comunario_id": "COM-001",
+    "horas_deuda": 2,
+    "horas_aportadas": 8,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-002",
+    "horas_deuda": 0,
+    "horas_aportadas": 10,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-003",
+    "horas_deuda": 1,
+    "horas_aportadas": 4,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-004",
+    "horas_deuda": 3,
+    "horas_aportadas": 7,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-005",
+    "horas_deuda": 0,
+    "horas_aportadas": 9,
+    "ausencia_injustificada_ultimo_ciclo": true
+  },
+  {
+    "comunario_id": "COM-006",
+    "horas_deuda": 2,
+    "horas_aportadas": 5,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-007",
+    "horas_deuda": 4,
+    "horas_aportadas": 6,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-008",
+    "horas_deuda": 1,
+    "horas_aportadas": 8,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-009",
+    "horas_deuda": 0,
+    "horas_aportadas": 3,
+    "ausencia_injustificada_ultimo_ciclo": false
+  },
+  {
+    "comunario_id": "COM-010",
+    "horas_deuda": 3,
+    "horas_aportadas": 6,
+    "ausencia_injustificada_ultimo_ciclo": true
+  }
+]

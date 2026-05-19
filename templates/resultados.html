@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultados - Sistema AYNI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <h1>Resultado de optimizacion</h1>
+    <p>Plan recomendado de asignacion de tareas comunitarias.</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <a href="/" class="link">Volver al inicio</a>
+
+        {% if errores %}
+            <h2>Errores encontrados</h2>
+            <ul>
+                {% for error in errores %}
+                    <li>{{ error }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+
+        {% if resultado %}
+            <h2>Metricas del resultado</h2>
+
+            <div class="stats">
+                <div>
+                    <strong>{{ resultado.fitness_total }}</strong>
+                    <span>Fitness total</span>
+                </div>
+                <div>
+                    <strong>{{ resultado.varianza_carga }}</strong>
+                    <span>Indice de equidad</span>
+                </div>
+                <div>
+                    <strong>{{ resultado.porcentaje_asignaciones_validas }}%</strong>
+                    <span>Asignaciones validas</span>
+                </div>
+            </div>
+
+            <h2>Plan de asignacion</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tarea</th>
+                        <th>Tipo</th>
+                        <th>Urgencia</th>
+                        <th>Comunario asignado</th>
+                        <th>Horas</th>
+                        <th>Fitness</th>
+                        <th>Viable</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for asignacion in resultado.plan %}
+                    <tr>
+                        <td>{{ asignacion.tarea }}</td>
+                        <td>{{ asignacion.tipo_labor }}</td>
+                        <td>{{ asignacion.urgencia }}</td>
+                        <td>{{ asignacion.comunario }}</td>
+                        <td>{{ asignacion.horas }}</td>
+                        <td>{{ asignacion.fitness }}</td>
+                        <td>{{ "Si" if asignacion.viable else "No" }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <h2>Carga total por comunario</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Comunario ID</th>
+                        <th>Horas asignadas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for comunario_id, horas in resultado.cargas.items() %}
+                    <tr>
+                        <td>{{ comunario_id }}</td>
+                        <td>{{ horas }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <h2>Trazabilidad general</h2>
+
+            {% if resultado.trazabilidad_general %}
+                <ul>
+                    {% for traza in resultado.trazabilidad_general %}
+                        <li><strong>{{ traza.regla }}:</strong> {{ traza.descripcion }} {{ traza.valor }}</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No se registraron penalizaciones generales importantes.</p>
+            {% endif %}
+        {% endif %}
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
